@@ -2,14 +2,14 @@
 class Clic < Formula
   desc "Control your Sonos speakers, with a live player for the terminal"
   homepage "https://clic.dance/cli"
-  url "https://github.com/nehayward/homebrew-tap/releases/download/clic-1.0.0/clic-macos.tar.gz"
-  version "1.0.0"
-  sha256 "8c98733efdb74012b6d6eac7d0e579b012702a92b37f8aa0d0f3d1b2e0ad2bae"
+  url "https://github.com/nehayward/homebrew-tap/releases/download/clic-1.0.1/clic-macos.tar.gz"
+  version "1.0.1"
+  sha256 "f71f5437890a85ab81547c5c6c4ab116ca94c8397bc1bf20bda6dd05a81523e6"
   license :cannot_represent
 
   bottle do
-    root_url "https://github.com/nehayward/homebrew-tap/releases/download/clic-1.0.0"
-    sha256 cellar: :any_skip_relocation, all: "02bbf177867a40a73ba47ca4f29331b6b06e17b58f823c9d016a411774d81d67"
+    root_url "https://github.com/nehayward/homebrew-tap/releases/download/clic-1.0.1"
+    sha256 cellar: :any_skip_relocation, all: "a2b88cd4edee87a1221a7998f0aab57954bbe1a0073474e605107ed3196cfaa1"
   end
 
   depends_on macos: :sonoma
